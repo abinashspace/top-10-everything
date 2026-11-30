@@ -16,10 +16,10 @@
     "unit": "championship points",
     "provider_last_updated": null
   },
-  "generated_at": "2026-11-23T19:00:20+00:00",
-  "refresh_after": "2026-11-30",
+  "generated_at": "2026-11-30T19:58:58+00:00",
+  "refresh_after": "2026-12-07",
   "snapshot": {
-    "retrieved_at": "2026-11-23T19:00:20+00:00",
+    "retrieved_at": "2026-11-30T19:58:58+00:00",
     "reference_period": null,
     "records_considered": 25,
     "records_ranked": 25,
@@ -36,7 +36,7 @@
       "commercial_use": "unclear",
       "attribution_required": true,
       "verification_result": "ok",
-      "last_checked": "2026-11-23T16:41:36+00:00"
+      "last_checked": "2026-11-30T17:37:23+00:00"
     }
   ],
   "ranking": [
@@ -44,10 +44,10 @@
       "rank": 1,
       "entity_id": "antonelli",
       "name": "Andrea Kimi Antonelli",
-      "value": 402.0,
+      "value": 427.0,
       "unit": "championship points",
       "extra": {
-        "wins": 9,
+        "wins": 10,
         "position": 1,
         "constructor": "Mercedes",
         "nationality": "Italian"
@@ -57,7 +57,7 @@
       "rank": 2,
       "entity_id": "max_verstappen",
       "name": "Max Verstappen",
-      "value": 304.0,
+      "value": 316.0,
       "unit": "championship points",
       "extra": {
         "wins": 4,
@@ -68,22 +68,35 @@
     },
     {
       "rank": 3,
-      "entity_id": "hamilton",
-      "name": "Lewis Hamilton",
-      "value": 267.0,
+      "entity_id": "russell",
+      "name": "George Russell",
+      "value": 282.0,
       "unit": "championship points",
       "extra": {
-        "wins": 1,
+        "wins": 3,
         "position": 3,
-        "constructor": "Ferrari",
+        "constructor": "Mercedes",
         "nationality": "British"
       }
     },
     {
       "rank": 4,
+      "entity_id": "hamilton",
+      "name": "Lewis Hamilton",
+      "value": 275.0,
+      "unit": "championship points",
+      "extra": {
+        "wins": 1,
+        "position": 4,
+        "constructor": "Ferrari",
+        "nationality": "British"
+      }
+    },
+    {
+      "rank": 5,
       "entity_id": "norris",
       "name": "Lando Norris",
-      "value": 264.0,
+      "value": 274.0,
       "unit": "championship points",
       "extra": {
         "wins": 3,
@@ -93,23 +106,10 @@
       }
     },
     {
-      "rank": 4,
-      "entity_id": "russell",
-      "name": "George Russell",
-      "value": 264.0,
-      "unit": "championship points",
-      "extra": {
-        "wins": 3,
-        "position": 4,
-        "constructor": "Mercedes",
-        "nationality": "British"
-      }
-    },
-    {
-      "rank": 5,
+      "rank": 6,
       "entity_id": "leclerc",
       "name": "Charles Leclerc",
-      "value": 250.0,
+      "value": 256.0,
       "unit": "championship points",
       "extra": {
         "wins": 1,
@@ -119,10 +119,10 @@
       }
     },
     {
-      "rank": 6,
+      "rank": 7,
       "entity_id": "piastri",
       "name": "Oscar Piastri",
-      "value": 167.0,
+      "value": 182.0,
       "unit": "championship points",
       "extra": {
         "wins": 0,
@@ -132,10 +132,10 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "entity_id": "hadjar",
       "name": "Isack Hadjar",
-      "value": 122.0,
+      "value": 126.0,
       "unit": "championship points",
       "extra": {
         "wins": 0,
@@ -145,10 +145,10 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 9,
       "entity_id": "lawson",
       "name": "Liam Lawson",
-      "value": 89.0,
+      "value": 91.0,
       "unit": "championship points",
       "extra": {
         "wins": 0,
@@ -158,7 +158,7 @@
       }
     },
     {
-      "rank": 9,
+      "rank": 10,
       "entity_id": "gasly",
       "name": "Pierre Gasly",
       "value": 52.0,

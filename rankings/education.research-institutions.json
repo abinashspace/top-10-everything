@@ -16,13 +16,13 @@
     "unit": "citations (OpenAlex, all time)",
     "provider_last_updated": null
   },
-  "generated_at": "2026-11-23T19:00:02+00:00",
-  "refresh_after": "2027-11-23",
+  "generated_at": "2026-11-30T19:58:35+00:00",
+  "refresh_after": "2027-11-30",
   "snapshot": {
-    "retrieved_at": "2026-11-23T19:00:02+00:00",
+    "retrieved_at": "2026-11-30T19:58:35+00:00",
     "reference_period": null,
-    "records_considered": 93,
-    "records_ranked": 93,
+    "records_considered": 92,
+    "records_ranked": 92,
     "records_missing_value": 0,
     "tied_at_cut": false,
     "provider": "OpenAlex institutions, sorted by cited_by_count"
@@ -36,7 +36,7 @@
       "commercial_use": "allowed",
       "attribution_required": false,
       "verification_result": "ok",
-      "last_checked": "2026-11-23T16:41:38+00:00"
+      "last_checked": "2026-11-30T17:37:25+00:00"
     }
   ],
   "ranking": [
@@ -44,10 +44,10 @@
       "rank": 1,
       "entity_id": "https://openalex.org/I136199984",
       "name": "Harvard University",
-      "value": 69889598,
+      "value": 68174124,
       "unit": "citations (OpenAlex, all time)",
       "extra": {
-        "works_count": 983257,
+        "works_count": 982757,
         "country_code": "US",
         "type": "education"
       }
@@ -56,10 +56,10 @@
       "rank": 2,
       "entity_id": "https://openalex.org/I1294671590",
       "name": "Centre National de la Recherche Scientifique",
-      "value": 58516118,
+      "value": 58026150,
       "unit": "citations (OpenAlex, all time)",
       "extra": {
-        "works_count": 1654835,
+        "works_count": 1641362,
         "country_code": "FR",
         "type": "government"
       }
@@ -68,10 +68,10 @@
       "rank": 3,
       "entity_id": "https://openalex.org/I19820366",
       "name": "Chinese Academy of Sciences",
-      "value": 39727881,
+      "value": 39509789,
       "unit": "citations (OpenAlex, all time)",
       "extra": {
-        "works_count": 1242339,
+        "works_count": 1248749,
         "country_code": "CN",
         "type": "government"
       }
@@ -80,10 +80,10 @@
       "rank": 4,
       "entity_id": "https://openalex.org/I97018004",
       "name": "Stanford University",
-      "value": 39575975,
+      "value": 38371971,
       "unit": "citations (OpenAlex, all time)",
       "extra": {
-        "works_count": 555941,
+        "works_count": 555207,
         "country_code": "US",
         "type": "education"
       }
@@ -92,10 +92,10 @@
       "rank": 5,
       "entity_id": "https://openalex.org/I63966007",
       "name": "Massachusetts Institute of Technology",
-      "value": 32400792,
+      "value": 31337963,
       "unit": "citations (OpenAlex, all time)",
       "extra": {
-        "works_count": 453168,
+        "works_count": 451590,
         "country_code": "US",
         "type": "education"
       }
@@ -104,10 +104,10 @@
       "rank": 6,
       "entity_id": "https://openalex.org/I95457486",
       "name": "University of California, Berkeley",
-      "value": 31255504,
+      "value": 30257109,
       "unit": "citations (OpenAlex, all time)",
       "extra": {
-        "works_count": 487384,
+        "works_count": 485808,
         "country_code": "US",
         "type": "education"
       }
@@ -116,46 +116,46 @@
       "rank": 7,
       "entity_id": "https://openalex.org/I201448701",
       "name": "University of Washington",
-      "value": 30792441,
+      "value": 30084460,
       "unit": "citations (OpenAlex, all time)",
       "extra": {
-        "works_count": 539773,
+        "works_count": 539880,
         "country_code": "US",
         "type": "education"
       }
     },
     {
       "rank": 8,
-      "entity_id": "https://openalex.org/I40120149",
-      "name": "University of Oxford",
-      "value": 30577824,
+      "entity_id": "https://openalex.org/I1299303238",
+      "name": "National Institutes of Health",
+      "value": 30016748,
       "unit": "citations (OpenAlex, all time)",
       "extra": {
-        "works_count": 633795,
-        "country_code": "GB",
-        "type": "education"
+        "works_count": 401129,
+        "country_code": "US",
+        "type": "government"
       }
     },
     {
       "rank": 9,
-      "entity_id": "https://openalex.org/I1299303238",
-      "name": "National Institutes of Health",
-      "value": 30552059,
+      "entity_id": "https://openalex.org/I40120149",
+      "name": "University of Oxford",
+      "value": 29602165,
       "unit": "citations (OpenAlex, all time)",
       "extra": {
-        "works_count": 401224,
-        "country_code": "US",
-        "type": "government"
+        "works_count": 631612,
+        "country_code": "GB",
+        "type": "education"
       }
     },
     {
       "rank": 10,
       "entity_id": "https://openalex.org/I27837315",
       "name": "University of Michigan",
-      "value": 30326977,
+      "value": 29561107,
       "unit": "citations (OpenAlex, all time)",
       "extra": {
-        "works_count": 1034465,
+        "works_count": 1034546,
         "country_code": "US",
         "type": "education"
       }

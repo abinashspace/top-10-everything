@@ -16,10 +16,10 @@
     "unit": "Lichess classical rating",
     "provider_last_updated": null
   },
-  "generated_at": "2026-11-23T19:00:19+00:00",
-  "refresh_after": "2026-12-23",
+  "generated_at": "2026-11-30T19:58:58+00:00",
+  "refresh_after": "2026-12-30",
   "snapshot": {
-    "retrieved_at": "2026-11-23T19:00:19+00:00",
+    "retrieved_at": "2026-11-30T19:58:58+00:00",
     "reference_period": null,
     "records_considered": 50,
     "records_ranked": 50,
@@ -36,78 +36,78 @@
       "commercial_use": "allowed_with_conditions",
       "attribution_required": true,
       "verification_result": "ok",
-      "last_checked": "2026-11-23T16:41:36+00:00"
+      "last_checked": "2026-11-30T17:37:23+00:00"
     }
   ],
   "ranking": [
     {
       "rank": 1,
-      "entity_id": "gek76",
-      "name": "gek76",
-      "value": 2527,
-      "unit": "Lichess classical rating"
-    },
-    {
-      "rank": 1,
-      "entity_id": "aigerakabane10",
-      "name": "AigerAkabane10",
-      "value": 2527,
+      "entity_id": "unicorn7love",
+      "name": "Unicorn7Love",
+      "value": 2758,
       "unit": "Lichess classical rating"
     },
     {
       "rank": 2,
-      "entity_id": "foxriverghost",
-      "name": "FoxRiverGhost",
-      "value": 2518,
+      "entity_id": "gek76",
+      "name": "gek76",
+      "value": 2528,
       "unit": "Lichess classical rating"
     },
     {
       "rank": 3,
-      "entity_id": "sternsinger1",
-      "name": "Sternsinger1",
-      "value": 2495,
-      "unit": "Lichess classical rating"
-    },
-    {
-      "rank": 3,
-      "entity_id": "ggplayer",
-      "name": "GGplayer",
-      "value": 2495,
+      "entity_id": "tem7702",
+      "name": "Tem7702",
+      "value": 2526,
       "unit": "Lichess classical rating"
     },
     {
       "rank": 4,
-      "entity_id": "moussardraser",
-      "name": "Moussardraser",
-      "value": 2484,
+      "entity_id": "foxriverghost",
+      "name": "FoxRiverGhost",
+      "value": 2524,
       "unit": "Lichess classical rating"
     },
     {
       "rank": 5,
-      "entity_id": "john_kramer1953",
-      "name": "John_Kramer1953",
-      "value": 2483,
+      "entity_id": "sternsinger1",
+      "name": "Sternsinger1",
+      "value": 2506,
       "unit": "Lichess classical rating"
     },
     {
       "rank": 6,
-      "entity_id": "tactic_turtle",
-      "name": "Tactic_Turtle",
-      "value": 2482,
+      "entity_id": "john_kramer1953",
+      "name": "John_Kramer1953",
+      "value": 2491,
       "unit": "Lichess classical rating"
     },
     {
       "rank": 7,
       "entity_id": "dablitzmaster",
       "name": "dablitzmaster",
-      "value": 2461,
+      "value": 2476,
+      "unit": "Lichess classical rating"
+    },
+    {
+      "rank": 7,
+      "entity_id": "tactic_turtle",
+      "name": "Tactic_Turtle",
+      "value": 2476,
       "unit": "Lichess classical rating"
     },
     {
       "rank": 8,
+      "entity_id": "lance5500",
+      "name": "Lance5500",
+      "value": 2472,
+      "unit": "Lichess classical rating"
+    },
+    {
+      "rank": 9,
       "entity_id": "lucascrotti",
       "name": "lucascrotti",
-      "value": 2458,
+      "value": 2469,
       "unit": "Lichess classical rating"
     }
   ],

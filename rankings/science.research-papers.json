@@ -16,11 +16,11 @@
     "unit": "citations (OpenAlex, all time)",
     "provider_last_updated": null
   },
-  "generated_at": "2026-11-23T19:00:18+00:00",
-  "refresh_after": "2026-11-30",
+  "generated_at": "2026-11-30T19:58:54+00:00",
+  "refresh_after": "2026-12-07",
   "snapshot": {
-    "retrieved_at": "2026-11-23T19:00:18+00:00",
-    "reference_period": "2000",
+    "retrieved_at": "2026-11-30T19:58:54+00:00",
+    "reference_period": "1951",
     "records_considered": 50,
     "records_ranked": 50,
     "records_missing_value": 0,
@@ -36,28 +36,15 @@
       "commercial_use": "allowed",
       "attribution_required": false,
       "verification_result": "ok",
-      "last_checked": "2026-11-23T16:41:38+00:00"
+      "last_checked": "2026-11-30T17:37:25+00:00"
     }
   ],
   "ranking": [
     {
       "rank": 1,
-      "entity_id": "https://openalex.org/W2582743722",
-      "name": "R: A Language and Environment for Statistical Computing",
-      "value": 357574,
-      "unit": "citations (OpenAlex, all time)",
-      "period": "2000",
-      "extra": {
-        "publication_year": 2000,
-        "doi": "https://doi.org/10.32614/r.manuals",
-        "type": "dataset"
-      }
-    },
-    {
-      "rank": 2,
       "entity_id": "https://openalex.org/W1775749144",
       "name": "PROTEIN MEASUREMENT WITH THE FOLIN PHENOL REAGENT",
-      "value": 338430,
+      "value": 328755,
       "unit": "citations (OpenAlex, all time)",
       "period": "1951",
       "extra": {
@@ -67,10 +54,10 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 2,
       "entity_id": "https://openalex.org/W1979290264",
       "name": "Using thematic analysis in psychology",
-      "value": 292956,
+      "value": 308528,
       "unit": "citations (OpenAlex, all time)",
       "period": "2006",
       "extra": {
@@ -80,10 +67,10 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 3,
       "entity_id": "https://openalex.org/W2194775991",
       "name": "Deep Residual Learning for Image Recognition",
-      "value": 292680,
+      "value": 291281,
       "unit": "citations (OpenAlex, all time)",
       "period": "2016",
       "extra": {
@@ -93,10 +80,10 @@
       }
     },
     {
-      "rank": 5,
+      "rank": 4,
       "entity_id": "https://openalex.org/W2128635872",
       "name": "A Rapid and Sensitive Method for the Quantitation of Microgram Quantities of Protein Utilizing the Principle of Protein-Dye Binding",
-      "value": 279792,
+      "value": 280788,
       "unit": "citations (OpenAlex, all time)",
       "period": "1976",
       "extra": {
@@ -106,10 +93,10 @@
       }
     },
     {
-      "rank": 6,
+      "rank": 5,
       "entity_id": "https://openalex.org/W2100837269",
       "name": "Cleavage of Structural Proteins during the Assembly of the Head of Bacteriophage T4",
-      "value": 271087,
+      "value": 261258,
       "unit": "citations (OpenAlex, all time)",
       "period": "1970",
       "extra": {
@@ -119,10 +106,10 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 6,
       "entity_id": "https://openalex.org/W1981368803",
       "name": "Generalized Gradient Approximation Made Simple",
-      "value": 228589,
+      "value": 228217,
       "unit": "citations (OpenAlex, all time)",
       "period": "1996",
       "extra": {
@@ -132,10 +119,10 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 7,
       "entity_id": "https://openalex.org/W2107277218",
       "name": "Analysis of Relative Gene Expression Data Using Real-Time Quantitative PCR and the 2−ΔΔCT Method",
-      "value": 201216,
+      "value": 201089,
       "unit": "citations (OpenAlex, all time)",
       "period": "2001",
       "extra": {
@@ -145,10 +132,10 @@
       }
     },
     {
-      "rank": 9,
+      "rank": 8,
       "entity_id": "https://openalex.org/W2911964244",
       "name": "Random Forests",
-      "value": 170419,
+      "value": 171900,
       "unit": "citations (OpenAlex, all time)",
       "period": "2001",
       "extra": {
@@ -158,15 +145,28 @@
       }
     },
     {
-      "rank": 10,
-      "entity_id": "https://openalex.org/W2945792041",
-      "name": "Yaşlı Kadınlarda Üreme Sağlığı",
-      "value": 169641,
+      "rank": 9,
+      "entity_id": "https://openalex.org/W3118615836",
+      "name": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+      "value": 164710,
       "unit": "citations (OpenAlex, all time)",
-      "period": "2019",
+      "period": "2021",
       "extra": {
-        "publication_year": 2019,
-        "type": "article"
+        "publication_year": 2021,
+        "doi": "https://doi.org/10.1136/bmj.n71",
+        "type": "review"
+      }
+    },
+    {
+      "rank": 10,
+      "entity_id": "https://openalex.org/W2964121744",
+      "name": "Adam: A Method for Stochastic Optimization",
+      "value": 143434,
+      "unit": "citations (OpenAlex, all time)",
+      "period": "2015",
+      "extra": {
+        "publication_year": 2015,
+        "type": "preprint"
       }
     }
   ],
