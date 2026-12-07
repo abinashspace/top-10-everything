@@ -16,10 +16,10 @@
     "unit": "moment magnitude (Mw)",
     "provider_last_updated": null
   },
-  "generated_at": "2026-11-30T19:58:52+00:00",
-  "refresh_after": "2026-12-01",
+  "generated_at": "2026-12-07T20:33:12+00:00",
+  "refresh_after": "2026-12-08",
   "snapshot": {
-    "retrieved_at": "2026-11-30T19:58:52+00:00",
+    "retrieved_at": "2026-12-07T20:33:12+00:00",
     "reference_period": "-303281320000",
     "records_considered": 100,
     "records_ranked": 100,
@@ -36,7 +36,7 @@
       "commercial_use": "allowed",
       "attribution_required": false,
       "verification_result": "ok",
-      "last_checked": "2026-11-30T17:37:28+00:00"
+      "last_checked": "2026-12-07T17:44:38+00:00"
     }
   ],
   "ranking": [
@@ -82,7 +82,7 @@
     {
       "rank": 3,
       "entity_id": "official20041226005853450_30",
-      "name": "2004 Sumatra - Andaman Islands Earthquake",
+      "name": "2004 Great Sumatra-Andaman Islands Earthquake",
       "value": 9.1,
       "unit": "moment magnitude (Mw)",
       "period": "1104022733450",

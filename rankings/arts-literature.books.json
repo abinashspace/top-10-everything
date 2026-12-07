@@ -16,10 +16,10 @@
     "unit": "editions published",
     "provider_last_updated": null
   },
-  "generated_at": "2026-11-30T19:58:33+00:00",
-  "refresh_after": "2026-12-30",
+  "generated_at": "2026-12-07T20:32:54+00:00",
+  "refresh_after": "2027-01-06",
   "snapshot": {
-    "retrieved_at": "2026-11-30T19:58:33+00:00",
+    "retrieved_at": "2026-12-07T20:32:54+00:00",
     "reference_period": null,
     "records_considered": 50,
     "records_ranked": 50,
@@ -36,7 +36,7 @@
       "commercial_use": "unclear",
       "attribution_required": true,
       "verification_result": "ok",
-      "last_checked": "2026-11-30T17:37:25+00:00"
+      "last_checked": "2026-12-07T17:44:34+00:00"
     }
   ],
   "ranking": [
@@ -122,7 +122,7 @@
       "rank": 7,
       "entity_id": "/works/OL9170454W",
       "name": "Hamlet",
-      "value": 2492,
+      "value": 2491,
       "unit": "editions published",
       "extra": {
         "first_publish_year": 1603,
@@ -148,7 +148,7 @@
       "rank": 9,
       "entity_id": "/works/OL45089W",
       "name": "Robinson Crusoe",
-      "value": 2420,
+      "value": 2421,
       "unit": "editions published",
       "extra": {
         "first_publish_year": 1686,

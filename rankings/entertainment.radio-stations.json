@@ -16,10 +16,10 @@
     "unit": "clicks (Radio Browser, all time)",
     "provider_last_updated": null
   },
-  "generated_at": "2026-11-30T19:58:36+00:00",
-  "refresh_after": "2026-12-07",
+  "generated_at": "2026-12-07T20:32:58+00:00",
+  "refresh_after": "2026-12-14",
   "snapshot": {
-    "retrieved_at": "2026-11-30T19:58:36+00:00",
+    "retrieved_at": "2026-12-07T20:32:58+00:00",
     "reference_period": null,
     "records_considered": 50,
     "records_ranked": 50,
@@ -36,75 +36,15 @@
       "commercial_use": "unclear",
       "attribution_required": true,
       "verification_result": "ok",
-      "last_checked": "2026-11-30T17:37:26+00:00"
+      "last_checked": "2026-12-07T17:44:36+00:00"
     }
   ],
   "ranking": [
     {
       "rank": 1,
-      "entity_id": "595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3",
-      "name": "Christmas FM Non-stop!",
-      "value": 2528,
-      "unit": "clicks (Radio Browser, all time)",
-      "extra": {
-        "country": "Finland",
-        "tags": "advent,canti natalizi,canzoni di natale,carols,chansons de noël,christmas,christmas carols,christmas choir,christmas cla",
-        "codec": "AAC"
-      }
-    },
-    {
-      "rank": 2,
-      "entity_id": "b1201e74-2979-44d8-866e-02f74347a8d0",
-      "name": "Radio Armisa",
-      "value": 2032,
-      "unit": "clicks (Radio Browser, all time)",
-      "extra": {
-        "country": "Italy",
-        "tags": "anni 80,anni 90,balera,dance,folk,italiana,liscio,oldies,pop,popolare,tradizione",
-        "codec": "MP3"
-      }
-    },
-    {
-      "rank": 3,
-      "entity_id": "042d3140-227c-4fac-9387-4903b692d5f2",
-      "name": "RTL",
-      "value": 1726,
-      "unit": "clicks (Radio Browser, all time)",
-      "extra": {
-        "country": "France",
-        "tags": "généraliste",
-        "codec": "AAC"
-      }
-    },
-    {
-      "rank": 4,
-      "entity_id": "31074f8a-e6f4-11e9-a96c-52543be04c81",
-      "name": "France Info",
-      "value": 1455,
-      "unit": "clicks (Radio Browser, all time)",
-      "extra": {
-        "country": "France",
-        "tags": "aac,information,public radio,radio france",
-        "codec": "AAC"
-      }
-    },
-    {
-      "rank": 5,
-      "entity_id": "bd561f63-26fa-4bd1-b986-aa5025d7870b",
-      "name": "Christmas Hits Radio NL",
-      "value": 1396,
-      "unit": "clicks (Radio Browser, all time)",
-      "extra": {
-        "country": "The Netherlands",
-        "tags": "season,seasonal,xmas,xmas rock",
-        "codec": "MP3"
-      }
-    },
-    {
-      "rank": 6,
       "entity_id": "d1a54d2e-623e-4970-ab11-35f7b56c5ec3",
       "name": "Classic Vinyl HD",
-      "value": 1228,
+      "value": 4765,
       "unit": "clicks (Radio Browser, all time)",
       "extra": {
         "country": "The United States Of America",
@@ -113,50 +53,110 @@
       }
     },
     {
-      "rank": 7,
-      "entity_id": "12e68964-5928-4623-b82e-4bf9a4963780",
-      "name": "RMC Info Talk Sport ",
-      "value": 992,
+      "rank": 2,
+      "entity_id": "bceb7e71-3564-4cf6-aec6-3ba8adbe7e8a",
+      "name": "REGGAE CHILL CAFE",
+      "value": 4422,
       "unit": "clicks (Radio Browser, all time)",
       "extra": {
-        "country": "France",
-        "tags": "sports news",
+        "country": "Canada",
+        "tags": "reggea",
         "codec": "MP3"
       }
     },
     {
-      "rank": 8,
-      "entity_id": "51775b57-e11a-40ef-8894-38b07d80bb73",
-      "name": "Europe 1",
-      "value": 909,
+      "rank": 3,
+      "entity_id": "d28420a4-eccf-47a2-ace1-088c7e7cb7e0",
+      "name": "101 SMOOTH JAZZ",
+      "value": 2327,
+      "unit": "clicks (Radio Browser, all time)",
+      "extra": {
+        "country": "The United States Of America",
+        "tags": "easy listening,jazz,smooth jazz",
+        "codec": "MP3"
+      }
+    },
+    {
+      "rank": 4,
+      "entity_id": "595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3",
+      "name": "Christmas FM Non-stop!",
+      "value": 1803,
+      "unit": "clicks (Radio Browser, all time)",
+      "extra": {
+        "country": "Finland",
+        "tags": "advent,canti natalizi,canzoni di natale,carols,chansons de noël,christmas,christmas carols,christmas choir,christmas cla",
+        "codec": "AAC"
+      }
+    },
+    {
+      "rank": 5,
+      "entity_id": "042d3140-227c-4fac-9387-4903b692d5f2",
+      "name": "RTL",
+      "value": 1751,
       "unit": "clicks (Radio Browser, all time)",
       "extra": {
         "country": "France",
-        "tags": "génaraliste",
+        "tags": "généraliste",
+        "codec": "AAC"
+      }
+    },
+    {
+      "rank": 6,
+      "entity_id": "9617a958-0601-11e8-ae97-52543be04c81",
+      "name": "Radio Paradise Main Mix (EU) 320k AAC",
+      "value": 1520,
+      "unit": "clicks (Radio Browser, all time)",
+      "extra": {
+        "country": "The United States Of America",
+        "tags": "california,eclectic,free,internet,non-commercial,paradise,radio",
+        "codec": "AAC"
+      }
+    },
+    {
+      "rank": 7,
+      "entity_id": "31074f8a-e6f4-11e9-a96c-52543be04c81",
+      "name": "France Info",
+      "value": 1401,
+      "unit": "clicks (Radio Browser, all time)",
+      "extra": {
+        "country": "France",
+        "tags": "aac,information,public radio,radio france",
+        "codec": "AAC"
+      }
+    },
+    {
+      "rank": 8,
+      "entity_id": "b1201e74-2979-44d8-866e-02f74347a8d0",
+      "name": "Radio Armisa",
+      "value": 1345,
+      "unit": "clicks (Radio Browser, all time)",
+      "extra": {
+        "country": "Italy",
+        "tags": "anni 80,anni 90,balera,dance,folk,italiana,liscio,oldies,pop,popolare,tradizione",
         "codec": "MP3"
       }
     },
     {
       "rank": 9,
-      "entity_id": "78012206-1aa1-11e9-a80b-52543be04c81",
-      "name": "MANGORADIO",
-      "value": 894,
+      "entity_id": "bd561f63-26fa-4bd1-b986-aa5025d7870b",
+      "name": "Christmas Hits Radio NL",
+      "value": 1314,
       "unit": "clicks (Radio Browser, all time)",
       "extra": {
-        "country": "Germany",
-        "tags": "music,variety",
+        "country": "The Netherlands",
+        "tags": "season,seasonal,xmas,xmas rock",
         "codec": "MP3"
       }
     },
     {
       "rank": 10,
-      "entity_id": "b6fa9d93-97bf-48b0-8624-e8f84b817823",
-      "name": "Anon.FM",
-      "value": 862,
+      "entity_id": "12e68964-5928-4623-b82e-4bf9a4963780",
+      "name": "RMC Info Talk Sport ",
+      "value": 1033,
       "unit": "clicks (Radio Browser, all time)",
       "extra": {
-        "country": "The Russian Federation",
-        "tags": "anime,dnb,downtempo,experimental,jazz,psychedelic,rock,trance",
+        "country": "France",
+        "tags": "sports news",
         "codec": "MP3"
       }
     }
