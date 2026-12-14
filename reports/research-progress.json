@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-07T17:45:03+00:00",
+  "generated_at": "2026-12-14T23:43:46+00:00",
   "summary": {
     "schema_version": "1.0.0",
-    "generated_at": "2026-12-07T17:45:03+00:00",
+    "generated_at": "2026-12-14T23:43:46+00:00",
     "total_categories": 20,
     "total_topics": 532,
     "total_subcategories": 2071,
@@ -411,14 +411,14 @@
       "prohibited": 11
     },
     "verification": {
-      "ok": 115,
-      "rate_limited": 5,
+      "ok": 120,
+      "network_error": 2,
+      "rate_limited": 3,
       "forbidden": 16,
-      "network_error": 5,
       "http_error": 3,
       "auth_required": 15
     },
-    "verified_operational": 151
+    "verified_operational": 154
   },
   "coverage_by_category": [
     {
