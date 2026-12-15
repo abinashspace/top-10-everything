@@ -16,10 +16,10 @@
     "unit": "clicks (Radio Browser, all time)",
     "provider_last_updated": null
   },
-  "generated_at": "2026-12-07T20:32:58+00:00",
-  "refresh_after": "2026-12-14",
+  "generated_at": "2026-12-15T03:15:37+00:00",
+  "refresh_after": "2026-12-22",
   "snapshot": {
-    "retrieved_at": "2026-12-07T20:32:58+00:00",
+    "retrieved_at": "2026-12-15T03:15:37+00:00",
     "reference_period": null,
     "records_considered": 50,
     "records_ranked": 50,
@@ -36,7 +36,7 @@
       "commercial_use": "unclear",
       "attribution_required": true,
       "verification_result": "ok",
-      "last_checked": "2026-12-07T17:44:36+00:00"
+      "last_checked": "2026-12-14T23:43:28+00:00"
     }
   ],
   "ranking": [
@@ -44,7 +44,7 @@
       "rank": 1,
       "entity_id": "d1a54d2e-623e-4970-ab11-35f7b56c5ec3",
       "name": "Classic Vinyl HD",
-      "value": 4765,
+      "value": 8880,
       "unit": "clicks (Radio Browser, all time)",
       "extra": {
         "country": "The United States Of America",
@@ -54,33 +54,9 @@
     },
     {
       "rank": 2,
-      "entity_id": "bceb7e71-3564-4cf6-aec6-3ba8adbe7e8a",
-      "name": "REGGAE CHILL CAFE",
-      "value": 4422,
-      "unit": "clicks (Radio Browser, all time)",
-      "extra": {
-        "country": "Canada",
-        "tags": "reggea",
-        "codec": "MP3"
-      }
-    },
-    {
-      "rank": 3,
-      "entity_id": "d28420a4-eccf-47a2-ace1-088c7e7cb7e0",
-      "name": "101 SMOOTH JAZZ",
-      "value": 2327,
-      "unit": "clicks (Radio Browser, all time)",
-      "extra": {
-        "country": "The United States Of America",
-        "tags": "easy listening,jazz,smooth jazz",
-        "codec": "MP3"
-      }
-    },
-    {
-      "rank": 4,
       "entity_id": "595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3",
       "name": "Christmas FM Non-stop!",
-      "value": 1803,
+      "value": 8420,
       "unit": "clicks (Radio Browser, all time)",
       "extra": {
         "country": "Finland",
@@ -89,46 +65,10 @@
       }
     },
     {
-      "rank": 5,
-      "entity_id": "042d3140-227c-4fac-9387-4903b692d5f2",
-      "name": "RTL",
-      "value": 1751,
-      "unit": "clicks (Radio Browser, all time)",
-      "extra": {
-        "country": "France",
-        "tags": "généraliste",
-        "codec": "AAC"
-      }
-    },
-    {
-      "rank": 6,
-      "entity_id": "9617a958-0601-11e8-ae97-52543be04c81",
-      "name": "Radio Paradise Main Mix (EU) 320k AAC",
-      "value": 1520,
-      "unit": "clicks (Radio Browser, all time)",
-      "extra": {
-        "country": "The United States Of America",
-        "tags": "california,eclectic,free,internet,non-commercial,paradise,radio",
-        "codec": "AAC"
-      }
-    },
-    {
-      "rank": 7,
-      "entity_id": "31074f8a-e6f4-11e9-a96c-52543be04c81",
-      "name": "France Info",
-      "value": 1401,
-      "unit": "clicks (Radio Browser, all time)",
-      "extra": {
-        "country": "France",
-        "tags": "aac,information,public radio,radio france",
-        "codec": "AAC"
-      }
-    },
-    {
-      "rank": 8,
+      "rank": 3,
       "entity_id": "b1201e74-2979-44d8-866e-02f74347a8d0",
       "name": "Radio Armisa",
-      "value": 1345,
+      "value": 6121,
       "unit": "clicks (Radio Browser, all time)",
       "extra": {
         "country": "Italy",
@@ -137,10 +77,22 @@
       }
     },
     {
-      "rank": 9,
+      "rank": 4,
+      "entity_id": "042d3140-227c-4fac-9387-4903b692d5f2",
+      "name": "RTL",
+      "value": 5633,
+      "unit": "clicks (Radio Browser, all time)",
+      "extra": {
+        "country": "France",
+        "tags": "généraliste",
+        "codec": "AAC"
+      }
+    },
+    {
+      "rank": 5,
       "entity_id": "bd561f63-26fa-4bd1-b986-aa5025d7870b",
       "name": "Christmas Hits Radio NL",
-      "value": 1314,
+      "value": 5110,
       "unit": "clicks (Radio Browser, all time)",
       "extra": {
         "country": "The Netherlands",
@@ -149,10 +101,58 @@
       }
     },
     {
+      "rank": 6,
+      "entity_id": "31074f8a-e6f4-11e9-a96c-52543be04c81",
+      "name": "France Info",
+      "value": 4935,
+      "unit": "clicks (Radio Browser, all time)",
+      "extra": {
+        "country": "France",
+        "tags": "aac,information,public radio,radio france",
+        "codec": "AAC"
+      }
+    },
+    {
+      "rank": 7,
+      "entity_id": "d28420a4-eccf-47a2-ace1-088c7e7cb7e0",
+      "name": "101 SMOOTH JAZZ",
+      "value": 4660,
+      "unit": "clicks (Radio Browser, all time)",
+      "extra": {
+        "country": "The United States Of America",
+        "tags": "easy listening,jazz,smooth jazz",
+        "codec": "MP3"
+      }
+    },
+    {
+      "rank": 8,
+      "entity_id": "78012206-1aa1-11e9-a80b-52543be04c81",
+      "name": "MANGORADIO",
+      "value": 3845,
+      "unit": "clicks (Radio Browser, all time)",
+      "extra": {
+        "country": "Germany",
+        "tags": "music,variety",
+        "codec": "MP3"
+      }
+    },
+    {
+      "rank": 9,
+      "entity_id": "9617a958-0601-11e8-ae97-52543be04c81",
+      "name": "Radio Paradise Main Mix (EU) 320k AAC",
+      "value": 3683,
+      "unit": "clicks (Radio Browser, all time)",
+      "extra": {
+        "country": "The United States Of America",
+        "tags": "california,eclectic,free,internet,non-commercial,paradise,radio",
+        "codec": "AAC"
+      }
+    },
+    {
       "rank": 10,
       "entity_id": "12e68964-5928-4623-b82e-4bf9a4963780",
       "name": "RMC Info Talk Sport ",
-      "value": 1033,
+      "value": 3299,
       "unit": "clicks (Radio Browser, all time)",
       "extra": {
         "country": "France",

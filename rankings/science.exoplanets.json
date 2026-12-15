@@ -16,10 +16,10 @@
     "unit": "Earth masses",
     "provider_last_updated": null
   },
-  "generated_at": "2026-12-07T20:33:14+00:00",
-  "refresh_after": "2027-01-06",
+  "generated_at": "2026-12-15T03:15:48+00:00",
+  "refresh_after": "2027-01-14",
   "snapshot": {
-    "retrieved_at": "2026-12-07T20:33:14+00:00",
+    "retrieved_at": "2026-12-15T03:15:48+00:00",
     "reference_period": "2009",
     "records_considered": 50,
     "records_ranked": 50,
@@ -36,7 +36,7 @@
       "commercial_use": "allowed",
       "attribution_required": false,
       "verification_result": "ok",
-      "last_checked": "2026-12-07T17:44:33+00:00"
+      "last_checked": "2026-12-14T23:43:25+00:00"
     }
   ],
   "ranking": [

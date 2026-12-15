@@ -16,10 +16,10 @@
     "unit": "citations per published work (OpenAlex, all time)",
     "provider_last_updated": null
   },
-  "generated_at": "2026-12-07T20:33:15+00:00",
-  "refresh_after": "2027-12-07",
+  "generated_at": "2026-12-15T03:15:49+00:00",
+  "refresh_after": "2027-12-15",
   "snapshot": {
-    "retrieved_at": "2026-12-07T20:33:15+00:00",
+    "retrieved_at": "2026-12-15T03:15:49+00:00",
     "reference_period": null,
     "records_considered": 200,
     "records_ranked": 200,
@@ -38,7 +38,7 @@
       "commercial_use": "allowed",
       "attribution_required": false,
       "verification_result": "ok",
-      "last_checked": "2026-12-07T17:44:34+00:00"
+      "last_checked": "2026-12-14T23:43:26+00:00"
     }
   ],
   "ranking": [
@@ -46,11 +46,11 @@
       "rank": 1,
       "entity_id": "https://openalex.org/S73260565",
       "name": "Reviews of Modern Physics",
-      "value": 482.900873839432,
+      "value": 486.3843630399125,
       "unit": "citations per published work (OpenAlex, all time)",
       "extra": {
-        "works_count": 3662,
-        "cited_by_count": 1768383,
+        "works_count": 3658,
+        "cited_by_count": 1779194,
         "issn_l": "0034-6861",
         "type": "journal"
       }
@@ -59,11 +59,11 @@
       "rank": 2,
       "entity_id": "https://openalex.org/S46763546",
       "name": "Academy of Management Review",
-      "value": 477.12196452933154,
+      "value": 486.20512820512823,
       "unit": "citations per published work (OpenAlex, all time)",
       "extra": {
-        "works_count": 3665,
-        "cited_by_count": 1748652,
+        "works_count": 3627,
+        "cited_by_count": 1763466,
         "issn_l": "0363-7425",
         "type": "journal"
       }
@@ -72,11 +72,11 @@
       "rank": 3,
       "entity_id": "https://openalex.org/S41143188",
       "name": "Chemical Reviews",
-      "value": 426.1013268998794,
+      "value": 427.81414122668644,
       "unit": "citations per published work (OpenAlex, all time)",
       "extra": {
         "works_count": 10777,
-        "cited_by_count": 4592094,
+        "cited_by_count": 4610553,
         "issn_l": "0009-2665",
         "type": "journal"
       }
@@ -85,11 +85,11 @@
       "rank": 4,
       "entity_id": "https://openalex.org/S110447773",
       "name": "Cell",
-      "value": 364.9502449084816,
+      "value": 362.91510754272247,
       "unit": "citations per published work (OpenAlex, all time)",
       "extra": {
-        "works_count": 27153,
-        "cited_by_count": 9909494,
+        "works_count": 27152,
+        "cited_by_count": 9853871,
         "issn_l": "0092-8674",
         "type": "journal"
       }
@@ -98,11 +98,11 @@
       "rank": 5,
       "entity_id": "https://openalex.org/S29984966",
       "name": "Journal of Personality and Social Psychology",
-      "value": 289.37769338726986,
+      "value": 290.2610959583437,
       "unit": "citations per published work (OpenAlex, all time)",
       "extra": {
-        "works_count": 12113,
-        "cited_by_count": 3505232,
+        "works_count": 12099,
+        "cited_by_count": 3511869,
         "issn_l": "0022-3514",
         "type": "journal"
       }
@@ -111,11 +111,11 @@
       "rank": 6,
       "entity_id": "https://openalex.org/S316438",
       "name": "Chemical Society Reviews",
-      "value": 284.4151283683429,
+      "value": 285.38814044765036,
       "unit": "citations per published work (OpenAlex, all time)",
       "extra": {
-        "works_count": 9426,
-        "cited_by_count": 2680897,
+        "works_count": 9427,
+        "cited_by_count": 2690354,
         "issn_l": "0306-0012",
         "type": "journal"
       }
@@ -124,11 +124,11 @@
       "rank": 7,
       "entity_id": "https://openalex.org/S95464858",
       "name": "Econometrica",
-      "value": 275.9183198796005,
+      "value": 271.55176663927693,
       "unit": "citations per published work (OpenAlex, all time)",
       "extra": {
-        "works_count": 7309,
-        "cited_by_count": 2016687,
+        "works_count": 7302,
+        "cited_by_count": 1982871,
         "issn_l": "0012-9682",
         "type": "journal"
       }
@@ -137,11 +137,11 @@
       "rank": 8,
       "entity_id": "https://openalex.org/S137905309",
       "name": "Nature Genetics",
-      "value": 274.4695286195286,
+      "value": 269.6468805253852,
       "unit": "citations per published work (OpenAlex, all time)",
       "extra": {
-        "works_count": 11880,
-        "cited_by_count": 3260698,
+        "works_count": 11877,
+        "cited_by_count": 3202596,
         "issn_l": "1061-4036",
         "type": "journal"
       }
@@ -150,11 +150,11 @@
       "rank": 9,
       "entity_id": "https://openalex.org/S103895331",
       "name": "Nature Materials",
-      "value": 265.6354049493813,
+      "value": 266.922134609969,
       "unit": "citations per published work (OpenAlex, all time)",
       "extra": {
-        "works_count": 7112,
-        "cited_by_count": 1889199,
+        "works_count": 7102,
+        "cited_by_count": 1895681,
         "issn_l": "1476-1122",
         "type": "journal"
       }
@@ -163,11 +163,11 @@
       "rank": 10,
       "entity_id": "https://openalex.org/S168778273",
       "name": "Genes & Development",
-      "value": 249.18961420975222,
+      "value": 248.855963821368,
       "unit": "citations per published work (OpenAlex, all time)",
       "extra": {
-        "works_count": 8839,
-        "cited_by_count": 2202587,
+        "works_count": 8845,
+        "cited_by_count": 2201131,
         "issn_l": "0890-9369",
         "type": "journal"
       }

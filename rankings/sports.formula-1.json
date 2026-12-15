@@ -16,10 +16,10 @@
     "unit": "championship points",
     "provider_last_updated": null
   },
-  "generated_at": "2026-12-07T20:33:17+00:00",
-  "refresh_after": "2026-12-14",
+  "generated_at": "2026-12-15T03:15:52+00:00",
+  "refresh_after": "2026-12-22",
   "snapshot": {
-    "retrieved_at": "2026-12-07T20:33:17+00:00",
+    "retrieved_at": "2026-12-15T03:15:52+00:00",
     "reference_period": null,
     "records_considered": 25,
     "records_ranked": 25,
@@ -36,7 +36,7 @@
       "commercial_use": "unclear",
       "attribution_required": true,
       "verification_result": "ok",
-      "last_checked": "2026-12-07T17:44:33+00:00"
+      "last_checked": "2026-12-14T23:43:24+00:00"
     }
   ],
   "ranking": [

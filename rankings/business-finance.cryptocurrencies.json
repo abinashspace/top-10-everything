@@ -16,10 +16,10 @@
     "unit": "USD market capitalisation",
     "provider_last_updated": null
   },
-  "generated_at": "2026-12-07T20:32:54+00:00",
-  "refresh_after": "2026-12-08",
+  "generated_at": "2026-12-15T03:15:34+00:00",
+  "refresh_after": "2026-12-16",
   "snapshot": {
-    "retrieved_at": "2026-12-07T20:32:54+00:00",
+    "retrieved_at": "2026-12-15T03:15:34+00:00",
     "reference_period": null,
     "records_considered": 100,
     "records_ranked": 100,
@@ -36,7 +36,7 @@
       "commercial_use": "allowed_with_conditions",
       "attribution_required": true,
       "verification_result": "ok",
-      "last_checked": "2026-12-07T17:44:30+00:00"
+      "last_checked": "2026-12-14T23:43:20+00:00"
     }
   ],
   "ranking": [
@@ -44,35 +44,35 @@
       "rank": 1,
       "entity_id": "bitcoin",
       "name": "Bitcoin",
-      "value": 959772418622,
+      "value": 913406632230,
       "unit": "USD market capitalisation",
       "extra": {
         "symbol": "btc",
-        "price_usd": 47693,
+        "price_usd": 45388,
         "provider_rank": 1
       }
     },
     {
       "rank": 2,
-      "entity_id": "ethereum",
-      "name": "Ethereum",
-      "value": 178285929395,
+      "entity_id": "tether",
+      "name": "Tether",
+      "value": 171774926431,
       "unit": "USD market capitalisation",
       "extra": {
-        "symbol": "eth",
-        "price_usd": 1457.99,
+        "symbol": "usdt",
+        "price_usd": 0.999311,
         "provider_rank": 2
       }
     },
     {
       "rank": 3,
-      "entity_id": "tether",
-      "name": "Tether",
-      "value": 172621442352,
+      "entity_id": "ethereum",
+      "name": "Ethereum",
+      "value": 169297138786,
       "unit": "USD market capitalisation",
       "extra": {
-        "symbol": "usdt",
-        "price_usd": 0.999673,
+        "symbol": "eth",
+        "price_usd": 1384.22,
         "provider_rank": 3
       }
     },
@@ -80,11 +80,11 @@
       "rank": 4,
       "entity_id": "usd-coin",
       "name": "USDC",
-      "value": 69346807053,
+      "value": 69601184004,
       "unit": "USD market capitalisation",
       "extra": {
         "symbol": "usdc",
-        "price_usd": 0.999878,
+        "price_usd": 0.999682,
         "provider_rank": 4
       }
     },
@@ -92,11 +92,11 @@
       "rank": 5,
       "entity_id": "binancecoin",
       "name": "BNB",
-      "value": 59368329107,
+      "value": 57168377238,
       "unit": "USD market capitalisation",
       "extra": {
         "symbol": "bnb",
-        "price_usd": 451.44,
+        "price_usd": 434.71,
         "provider_rank": 5
       }
     },
@@ -104,11 +104,11 @@
       "rank": 6,
       "entity_id": "ripple",
       "name": "XRP",
-      "value": 50110797409,
+      "value": 47654268565,
       "unit": "USD market capitalisation",
       "extra": {
         "symbol": "xrp",
-        "price_usd": 0.788941,
+        "price_usd": 0.747558,
         "provider_rank": 6
       }
     },
@@ -116,11 +116,11 @@
       "rank": 7,
       "entity_id": "solana",
       "name": "Solana",
-      "value": 35405872130,
+      "value": 32953875329,
       "unit": "USD market capitalisation",
       "extra": {
         "symbol": "sol",
-        "price_usd": 59.62,
+        "price_usd": 55.44,
         "provider_rank": 7
       }
     },
@@ -128,11 +128,11 @@
       "rank": 8,
       "entity_id": "figure-heloc",
       "name": "Figure Heloc",
-      "value": 28276612982,
+      "value": 28147084933,
       "unit": "USD market capitalisation",
       "extra": {
         "symbol": "figr_heloc",
-        "price_usd": 1.019,
+        "price_usd": 1.003,
         "provider_rank": 8
       }
     },
@@ -140,11 +140,11 @@
       "rank": 9,
       "entity_id": "tron",
       "name": "TRON",
-      "value": 25296150996,
+      "value": 26564995311,
       "unit": "USD market capitalisation",
       "extra": {
         "symbol": "trx",
-        "price_usd": 0.266062,
+        "price_usd": 0.27937,
         "provider_rank": 9
       }
     },
@@ -152,11 +152,11 @@
       "rank": 10,
       "entity_id": "hyperliquid",
       "name": "Hyperliquid",
-      "value": 13666346653,
+      "value": 14454348561,
       "unit": "USD market capitalisation",
       "extra": {
         "symbol": "hype",
-        "price_usd": 57.52,
+        "price_usd": 60.85,
         "provider_rank": 10
       }
     }

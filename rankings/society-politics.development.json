@@ -16,16 +16,16 @@
     "unit": "HDI score (0–1)",
     "provider_last_updated": null
   },
-  "generated_at": "2026-12-07T20:33:16+00:00",
-  "refresh_after": "2027-12-07",
+  "generated_at": "2026-12-15T03:15:51+00:00",
+  "refresh_after": "2027-12-15",
   "snapshot": {
-    "retrieved_at": "2026-12-07T20:33:16+00:00",
-    "reference_period": "2023",
+    "retrieved_at": "2026-12-15T03:15:51+00:00",
+    "reference_period": "2025",
     "records_considered": 193,
     "records_ranked": 193,
     "records_missing_value": 0,
-    "tied_at_cut": false,
-    "reference_year": 2023,
+    "tied_at_cut": true,
+    "reference_year": 2025,
     "grapher_slug": "human-development-index"
   },
   "sources": [
@@ -37,7 +37,7 @@
       "commercial_use": "allowed_with_conditions",
       "attribution_required": true,
       "verification_result": "ok",
-      "last_checked": "2026-12-07T17:44:35+00:00"
+      "last_checked": "2026-12-14T23:43:27+00:00"
     }
   ],
   "ranking": [
@@ -45,86 +45,86 @@
       "rank": 1,
       "entity_id": "ISL",
       "name": "Iceland",
-      "value": 0.972,
+      "value": 0.975,
       "unit": "HDI score (0–1)",
-      "period": "2023"
-    },
-    {
-      "rank": 2,
-      "entity_id": "CHE",
-      "name": "Switzerland",
-      "value": 0.97,
-      "unit": "HDI score (0–1)",
-      "period": "2023"
+      "period": "2025"
     },
     {
       "rank": 2,
       "entity_id": "NOR",
       "name": "Norway",
-      "value": 0.97,
+      "value": 0.973,
       "unit": "HDI score (0–1)",
-      "period": "2023"
+      "period": "2025"
     },
     {
       "rank": 3,
-      "entity_id": "DNK",
-      "name": "Denmark",
-      "value": 0.962,
+      "entity_id": "CHE",
+      "name": "Switzerland",
+      "value": 0.971,
       "unit": "HDI score (0–1)",
-      "period": "2023"
+      "period": "2025"
     },
     {
       "rank": 4,
-      "entity_id": "SWE",
-      "name": "Sweden",
-      "value": 0.959,
+      "entity_id": "HKG",
+      "name": "Hong Kong",
+      "value": 0.97,
       "unit": "HDI score (0–1)",
-      "period": "2023"
-    },
-    {
-      "rank": 4,
-      "entity_id": "DEU",
-      "name": "Germany",
-      "value": 0.959,
-      "unit": "HDI score (0–1)",
-      "period": "2023"
+      "period": "2025"
     },
     {
       "rank": 5,
-      "entity_id": "AUS",
-      "name": "Australia",
-      "value": 0.958,
+      "entity_id": "DNK",
+      "name": "Denmark",
+      "value": 0.964,
       "unit": "HDI score (0–1)",
-      "period": "2023"
+      "period": "2025"
     },
     {
       "rank": 6,
-      "entity_id": "NLD",
-      "name": "Netherlands",
-      "value": 0.955,
+      "entity_id": "DEU",
+      "name": "Germany",
+      "value": 0.963,
       "unit": "HDI score (0–1)",
-      "period": "2023"
-    },
-    {
-      "rank": 6,
-      "entity_id": "HKG",
-      "name": "Hong Kong",
-      "value": 0.955,
-      "unit": "HDI score (0–1)",
-      "period": "2023"
+      "period": "2025"
     },
     {
       "rank": 7,
-      "entity_id": "BEL",
-      "name": "Belgium",
-      "value": 0.951,
+      "entity_id": "SWE",
+      "name": "Sweden",
+      "value": 0.962,
       "unit": "HDI score (0–1)",
-      "period": "2023"
+      "period": "2025"
+    },
+    {
+      "rank": 8,
+      "entity_id": "AUS",
+      "name": "Australia",
+      "value": 0.961,
+      "unit": "HDI score (0–1)",
+      "period": "2025"
+    },
+    {
+      "rank": 9,
+      "entity_id": "NLD",
+      "name": "Netherlands",
+      "value": 0.96,
+      "unit": "HDI score (0–1)",
+      "period": "2025"
+    },
+    {
+      "rank": 10,
+      "entity_id": "IRL",
+      "name": "Ireland",
+      "value": 0.956,
+      "unit": "HDI score (0–1)",
+      "period": "2025"
     }
   ],
   "caveats": [
     "Weights are value judgements; a different weighting produces a different ranking.",
-    "Single reference year (2023) selected as the latest year with at least 50 country rows.",
+    "Single reference year (2025) selected as the latest year with at least 50 country rows.",
     "The HDI combines life expectancy, education and GNI per capita; weights are fixed, not derived from data."
   ],
   "licensing_risk": "medium",

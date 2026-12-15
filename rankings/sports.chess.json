@@ -16,10 +16,10 @@
     "unit": "Lichess classical rating",
     "provider_last_updated": null
   },
-  "generated_at": "2026-12-07T20:33:17+00:00",
-  "refresh_after": "2027-01-06",
+  "generated_at": "2026-12-15T03:15:51+00:00",
+  "refresh_after": "2027-01-14",
   "snapshot": {
-    "retrieved_at": "2026-12-07T20:33:17+00:00",
+    "retrieved_at": "2026-12-15T03:15:51+00:00",
     "reference_period": null,
     "records_considered": 50,
     "records_ranked": 50,
@@ -36,7 +36,7 @@
       "commercial_use": "allowed_with_conditions",
       "attribution_required": true,
       "verification_result": "ok",
-      "last_checked": "2026-12-07T17:44:33+00:00"
+      "last_checked": "2026-12-14T23:43:24+00:00"
     }
   ],
   "ranking": [
@@ -44,70 +44,70 @@
       "rank": 1,
       "entity_id": "unicorn7love",
       "name": "Unicorn7Love",
-      "value": 2762,
+      "value": 2766,
       "unit": "Lichess classical rating"
     },
     {
       "rank": 2,
-      "entity_id": "gek76",
-      "name": "gek76",
-      "value": 2529,
+      "entity_id": "foxriverghost",
+      "name": "FoxRiverGhost",
+      "value": 2545,
       "unit": "Lichess classical rating"
     },
     {
       "rank": 3,
-      "entity_id": "john_kramer1953",
-      "name": "John_Kramer1953",
-      "value": 2497,
+      "entity_id": "gek76",
+      "name": "gek76",
+      "value": 2531,
       "unit": "Lichess classical rating"
     },
     {
       "rank": 4,
-      "entity_id": "lucascrotti",
-      "name": "lucascrotti",
-      "value": 2483,
+      "entity_id": "john_kramer1953",
+      "name": "John_Kramer1953",
+      "value": 2508,
       "unit": "Lichess classical rating"
     },
     {
       "rank": 5,
-      "entity_id": "tactic_turtle",
-      "name": "Tactic_Turtle",
-      "value": 2472,
+      "entity_id": "ojaijoao",
+      "name": "OjaiJoao",
+      "value": 2483,
       "unit": "Lichess classical rating"
     },
     {
       "rank": 6,
-      "entity_id": "admiral_uz",
-      "name": "ADMIRAL_UZ",
-      "value": 2470,
+      "entity_id": "lucascrotti",
+      "name": "lucascrotti",
+      "value": 2477,
       "unit": "Lichess classical rating"
     },
     {
       "rank": 7,
-      "entity_id": "ojaijoao",
-      "name": "OjaiJoao",
-      "value": 2457,
+      "entity_id": "top4_one",
+      "name": "top4_one",
+      "value": 2469,
+      "unit": "Lichess classical rating"
+    },
+    {
+      "rank": 8,
+      "entity_id": "shaibioohwiyz",
+      "name": "shaibioohwiyz",
+      "value": 2454,
       "unit": "Lichess classical rating"
     },
     {
       "rank": 8,
       "entity_id": "kc6",
       "name": "kc6",
-      "value": 2446,
+      "value": 2454,
       "unit": "Lichess classical rating"
     },
     {
       "rank": 9,
-      "entity_id": "mw1966",
-      "name": "MW1966",
-      "value": 2442,
-      "unit": "Lichess classical rating"
-    },
-    {
-      "rank": 10,
-      "entity_id": "moussardraser",
-      "name": "Moussardraser",
-      "value": 2434,
+      "entity_id": "sylvlondon",
+      "name": "sylvlondon",
+      "value": 2437,
       "unit": "Lichess classical rating"
     }
   ],

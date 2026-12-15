@@ -16,10 +16,10 @@
     "unit": "tonnes CO2",
     "provider_last_updated": null
   },
-  "generated_at": "2026-12-07T20:33:00+00:00",
-  "refresh_after": "2027-12-07",
+  "generated_at": "2026-12-15T03:15:37+00:00",
+  "refresh_after": "2027-12-15",
   "snapshot": {
-    "retrieved_at": "2026-12-07T20:33:00+00:00",
+    "retrieved_at": "2026-12-15T03:15:37+00:00",
     "reference_period": "2025",
     "records_considered": 220,
     "records_ranked": 220,
@@ -37,7 +37,7 @@
       "commercial_use": "allowed_with_conditions",
       "attribution_required": true,
       "verification_result": "ok",
-      "last_checked": "2026-12-07T17:44:35+00:00"
+      "last_checked": "2026-12-14T23:43:27+00:00"
     }
   ],
   "ranking": [
